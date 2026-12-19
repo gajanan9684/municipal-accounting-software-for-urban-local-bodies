@@ -22,3 +22,9 @@ jobs:
       - run: npm run build
       - run: npm test
       - run: node --check public/assets/app.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-app-${{ matrix.os }}
+          path: public/assets/app.js
+          if-no-files-found: error
+          retention-days: 7
