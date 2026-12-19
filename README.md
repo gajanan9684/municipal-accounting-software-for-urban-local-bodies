@@ -1,0 +1,19 @@
+# Municipal Accounting Software for Urban Local Bodies
+
+Nagar Ledger is a local municipal accounting application for Windows. It includes officer sign-ins, voucher approvals, budgeting, payroll, bank accounts, and grant registers. The application stores records in a local SQLite database.
+
+## Run from source
+
+1. Install Node.js 24 or later and extract or clone this project into a writable folder.
+2. Run `npm start` in the project folder.
+3. Open `http://127.0.0.1:41863/` in Edge or Chrome. Complete the initial council and Chief Officer setup.
+
+The checked-in browser bundle allows `npm start` to run without installing npm dependencies. The application creates a clean `data` folder on first run. Keep that folder private and back it up separately. The Windows launcher source is under `tools/Launcher.cs`.
+
+## Develop
+
+Run `npm install` followed by `npm run build` to rebuild the application. Run `npm test` to check the core accounting workflows with synthetic test data.
+
+The reference catalogue and generated blank English and Marathi Form 64 are included. Features that open or append to original statutory PDFs require separately supplied copies at the catalogue paths. Validate outputs and workflows against the applicable accounting rules before official use.
+
+The project code is released under the MIT License. See `LICENSE`, `docs/THIRD-PARTY-NOTICES.txt`, and `public/fonts/OFL.txt`.

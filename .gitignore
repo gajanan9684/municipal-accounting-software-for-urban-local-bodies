@@ -1,0 +1,9 @@
+/data/
+/tmp/
+/runtime/
+/node_modules/
+/tests/.runtime/
+*.sqlite*
+*.nlbackup
+*.log
+.env*

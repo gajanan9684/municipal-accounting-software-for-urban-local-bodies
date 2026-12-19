@@ -1,0 +1,2434 @@
+[
+  {
+    "number": 1,
+    "title": "General Cash Book / Cashier’s Cash Book",
+    "pdfPages": [
+      145
+    ],
+    "printedPages": [
+      430
+    ],
+    "url": "/reference/form-001.pdf",
+    "evidence": [
+      "Form No. 1",
+      "(see NO. 48. 50, 94.473)",
+      "General Cash Book/ Cashier's Cash Book",
+      "Date",
+      "Voucher",
+      "No.",
+      "2",
+      "3",
+      "Particulars",
+      "4",
+      "Account",
+      "Code",
+      "6",
+      "Amount",
+      "Received (Dr.)",
+      "7",
+      "Amount",
+      "Paid (Cr.)",
+      "8",
+      "Remarks & Signature of Authorised",
+      "Officer",
+      "9"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 2,
+    "title": "General Bank Book",
+    "pdfPages": [
+      146
+    ],
+    "printedPages": [
+      431
+    ],
+    "url": "/reference/form-002.pdf",
+    "evidence": [
+      "Form No. 2",
+      "(See Rule No. 48Æ2. 94, 473)",
+      "General Bank BOO*",
+      "Date Of",
+      "Receipt",
+      "Amo urg",
+      "paid",
+      "3",
+      "4",
+      "Received",
+      "9",
+      "Atmorised",
+      "2",
+      "6",
+      "7"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 3,
+    "title": "Journal Register",
+    "pdfPages": [
+      147
+    ],
+    "printedPages": [
+      432
+    ],
+    "url": "/reference/form-003.pdf",
+    "evidence": [
+      "Form No. 3",
+      "(See Rule NO 48, 55)",
+      "hurnalre ster",
+      "1",
+      "Particulars",
+      "3",
+      "Accou nt",
+      "code",
+      "4",
+      "Ledger",
+      "Folio",
+      "5",
+      "Amount( Dr,)",
+      "6",
+      "Amount (",
+      "RS.",
+      "7",
+      "Remarks & Signature cf",
+      "Authorised Officer",
+      "8"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 4,
+    "title": "General Ledger",
+    "pdfPages": [
+      148
+    ],
+    "printedPages": [
+      433
+    ],
+    "url": "/reference/form-004.pdf",
+    "evidence": [
+      "Form NO. 4",
+      "(See Rule Mo.48, 57 to 60)",
+      "General ledger",
+      "Date",
+      "1",
+      "Particulars",
+      "2",
+      "Account",
+      "code",
+      "3",
+      "Folio",
+      "4",
+      "Amount ( Dr.)",
+      "Rs.",
+      "5",
+      "Amount ( Cr.)",
+      "Rs.",
+      "6",
+      "Remarks & Signature of",
+      "Authorised Officer",
+      "7"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 5,
+    "title": "Bank Reconciliation Statement",
+    "pdfPages": [
+      149,
+      150,
+      151,
+      152
+    ],
+    "printedPages": [
+      434,
+      435,
+      436,
+      437
+    ],
+    "url": "/reference/form-005.pdf",
+    "evidence": [
+      "Form NO.5",
+      "(See Rule NO. 54, 228, 396, 399, 447 )",
+      "Bank Reconciliation Statement",
+      "Name of the bank .",
+      "Account NO"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 6,
+    "title": "Journal Voucher",
+    "pdfPages": [
+      150
+    ],
+    "printedPages": [
+      435
+    ],
+    "url": "/reference/form-006.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 7,
+    "title": "Trial Balance",
+    "pdfPages": [
+      151
+    ],
+    "printedPages": [
+      436
+    ],
+    "url": "/reference/form-007.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 8,
+    "title": "Cheque Issue Register",
+    "pdfPages": [
+      152
+    ],
+    "printedPages": [
+      437
+    ],
+    "url": "/reference/form-008.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 9,
+    "title": "Prescribed Form 9 — title verification pending",
+    "pdfPages": [
+      156
+    ],
+    "printedPages": [
+      441
+    ],
+    "url": "/reference/form-009.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 10,
+    "title": "Prescribed Form 10 — title verification pending",
+    "pdfPages": [
+      156
+    ],
+    "printedPages": [
+      441
+    ],
+    "url": "/reference/form-010.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 11,
+    "title": "Prescribed Form 11 — title verification pending",
+    "pdfPages": [
+      157
+    ],
+    "printedPages": [
+      442
+    ],
+    "url": "/reference/form-011.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 12,
+    "title": "Work Order Register",
+    "pdfPages": [
+      158
+    ],
+    "printedPages": [
+      443
+    ],
+    "url": "/reference/form-012.pdf",
+    "evidence": [
+      "Form No 12",
+      "( see Rule No. 62,120)",
+      "VVork Order Register",
+      "Sr",
+      "Date",
+      "Name of the",
+      "proect",
+      "Work",
+      "Order no.",
+      "Ref of WIP",
+      "Register",
+      "Estimated",
+      "Cost RS.",
+      "Tender",
+      "Cost Rs.",
+      "Name of the contractor",
+      "Sanctioned",
+      "Tender rates",
+      "in % over",
+      "estimate",
+      "Year in which",
+      "sanctioned"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 13,
+    "title": "Register of Bills Received",
+    "pdfPages": [
+      159
+    ],
+    "printedPages": [
+      444
+    ],
+    "url": "/reference/form-013.pdf",
+    "evidence": [
+      "Date of",
+      "Name of the",
+      "No",
+      "received",
+      "Form No. 13",
+      "(See Rule Nc 62, 145, 256",
+      "Register of Bills Received",
+      "Total",
+      "Of",
+      "Bill"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 14,
+    "title": "Register for Unpaid Amounts",
+    "pdfPages": [
+      160
+    ],
+    "printedPages": [
+      445
+    ],
+    "url": "/reference/form-014.pdf",
+    "evidence": [
+      "Form No. 14",
+      "(See No. 62.'69, '70)",
+      "Re is&r For Un id Amounts",
+      "Amount Signature or lilte Sr.No",
+      "te Sr.No",
+      "of credit",
+      "2",
+      "onnectm",
+      "No of",
+      "payment",
+      "3",
+      "Receipt",
+      "Name of",
+      "4",
+      "what",
+      "account",
+      "5",
+      "Authorised",
+      "Officer",
+      "6",
+      "of",
+      "payment",
+      "8",
+      "9",
+      "No of",
+      "original",
+      "10",
+      "Pavrnent",
+      "Name o f",
+      "person",
+      "11",
+      "Amount",
+      "Rs.",
+      "12",
+      "Acquitta",
+      "nce",
+      "of payee",
+      "13",
+      "Signature of",
+      "Authorised",
+      "Officer",
+      "14"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 15,
+    "title": "Register of Lands",
+    "pdfPages": [
+      161
+    ],
+    "printedPages": [
+      446
+    ],
+    "url": "/reference/form-015.pdf",
+    "evidence": [
+      "Form No. 15",
+      "(See Rule No, 62, 191)",
+      "Re Ster Of Lands",
+      "Name of the asset",
+      "Building, trees if any acquired with the",
+      "Asset ID NO „",
+      "Ref. No. of agreement",
+      "Value paid acquiring build\"'",
+      "Purpose"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 16,
+    "title": "Register of Immoveable Properties",
+    "pdfPages": [
+      162
+    ],
+    "printedPages": [
+      447
+    ],
+    "url": "/reference/form-016.pdf",
+    "evidence": [
+      "Name of the asset",
+      "Asset ID No",
+      "Form No. 16",
+      "(See Rule No, 62. 190",
+      "Register of Immoveable Properties",
+      "— . of",
+      "Source of funds.",
+      "No. and date of cyders under which property was acquired, purchased or",
+      "Warranty (Y / N)",
+      "Ifyes, expiry date..„..m"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 17,
+    "title": "Register of Movable Properties",
+    "pdfPages": [
+      163
+    ],
+    "printedPages": [
+      448
+    ],
+    "url": "/reference/form-017.pdf",
+    "evidence": [
+      "Name Ot",
+      "Asset ld so",
+      "Form No. 17",
+      "(See Ru\"No",
+      "of Movable Pro",
+      "W'•mWy (Y NE",
+      "If yes,",
+      "Sectr\"y"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 18,
+    "title": "Register of Work in Progress",
+    "pdfPages": [
+      164
+    ],
+    "printedPages": [
+      449
+    ],
+    "url": "/reference/form-018.pdf",
+    "evidence": [
+      "Form No. 18",
+      "r Of Work In",
+      "Nameof the project",
+      "lotment for the",
+      "Account Code — — .",
+      "Location of the project",
+      "date of",
+      "Source from which proect is being funded.„"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 19,
+    "title": "Register of Investments",
+    "pdfPages": [
+      165
+    ],
+    "printedPages": [
+      450
+    ],
+    "url": "/reference/form-019.pdf",
+    "evidence": [
+      "Form No. 19",
+      "(See Rule No. 62, 215, 443 )",
+      "Register of Investments",
+      "Type Of investment.........„.",
+      "Whether interest will be credited „",
+      "Particulars Of investment quoting no and date",
+      "name Of the „",
+      "Rateof interest...„................ .",
+      "A/C NO. .",
+      "Periodicity",
+      "Whether",
+      "re withdrawal"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 20,
+    "title": "Register of Imprest Advances",
+    "pdfPages": [
+      166
+    ],
+    "printedPages": [
+      451
+    ],
+    "url": "/reference/form-020.pdf",
+    "evidence": [
+      "Form NO. 20",
+      "ot I rest Advances",
+      "NO",
+      "May",
+      "Jun",
+      "10",
+      "11"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 21,
+    "title": "Stock Register",
+    "pdfPages": [
+      167
+    ],
+    "printedPages": [
+      452
+    ],
+    "url": "/reference/form-021.pdf",
+    "evidence": [
+      "Form NO. 21",
+      "Rule Q,",
+      "Register",
+      "Name Of the department",
+      "Name of the article",
+      "Account code"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 22,
+    "title": "Register of Advances Given to Employees",
+    "pdfPages": [
+      168
+    ],
+    "printedPages": [
+      453
+    ],
+    "url": "/reference/form-022.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 23,
+    "title": "Loan Register",
+    "pdfPages": [
+      169
+    ],
+    "printedPages": [
+      454
+    ],
+    "url": "/reference/form-023.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 24,
+    "title": "Register of Deposits",
+    "pdfPages": [
+      170
+    ],
+    "printedPages": [
+      455
+    ],
+    "url": "/reference/form-024.pdf",
+    "evidence": [
+      "Form No. 24",
+      "(See Rule Mo. 62, 295, 453)",
+      "No",
+      "1",
+      "Date",
+      "2",
+      "Name Of the",
+      "depositor",
+      "3",
+      "Type Of",
+      "de sit",
+      "4",
+      "ster of De",
+      "purpose",
+      "5",
+      "Received",
+      "Voucher NO",
+      "6",
+      "Amount",
+      "recovered Rs.",
+      "7",
+      "date",
+      "of refund",
+      "8",
+      "Date Of",
+      "repayment",
+      "9",
+      "10",
+      "11"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 25,
+    "title": "Register of Security Deposits",
+    "pdfPages": [
+      171
+    ],
+    "printedPages": [
+      456
+    ],
+    "url": "/reference/form-025.pdf",
+    "evidence": [
+      "No and date",
+      "of order under",
+      "Form No. 25",
+      "(See Rules No.62, 301)",
+      "Register of Security Deposits",
+      "Name and",
+      "address of",
+      "1",
+      "Date Of",
+      "deposit",
+      "4",
+      "Purpose",
+      "of",
+      "de",
+      "6",
+      "Number",
+      "and date",
+      "of r",
+      "7",
+      "Amount",
+      "which",
+      "No",
+      "2",
+      "osited",
+      "Date",
+      "3",
+      "8",
+      "Date",
+      "9"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 26,
+    "title": "Register of Grants",
+    "pdfPages": [
+      172
+    ],
+    "printedPages": [
+      457
+    ],
+    "url": "/reference/form-026.pdf",
+    "evidence": [
+      "Mature Of",
+      "Form NO. 26",
+      "[See 62.315 450)",
+      "Kter of Grants",
+      "Grants received",
+      "Order/Desigya",
+      "of authority"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 27,
+    "title": "Demand Register",
+    "pdfPages": [
+      173
+    ],
+    "printedPages": [
+      458
+    ],
+    "url": "/reference/form-027.pdf",
+    "evidence": [
+      "Name the Departmerc",
+      "Nne",
+      "Form NO. 27",
+      "Ret No",
+      "denn",
+      "Odd-ate"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 28,
+    "title": "Register of Salary Payable",
+    "pdfPages": [
+      174
+    ],
+    "printedPages": [
+      459
+    ],
+    "url": "/reference/form-028.pdf",
+    "evidence": [
+      "Form No. 28",
+      "(See Rule NO. 62, 353 to 357 )",
+      "Register of Salary Payable",
+      "Name of the department",
+      "Sr.N0",
+      "1",
+      "Name Of the",
+      "Employee",
+      "2",
+      "NO. Of",
+      "present",
+      "3",
+      "Total Salary",
+      "payable",
+      "4",
+      "Leave",
+      "salary",
+      "5",
+      "Allowances",
+      "1",
+      "6",
+      "2",
+      "Rs.",
+      "7",
+      "Gross",
+      "salary",
+      "8 4t07"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_main_salary_tables_populated_with_continuations_and_component_annexures_acceptance_pending",
+    "mappingVerified": false
+  },
+  {
+    "number": 29,
+    "title": "Register of Suits",
+    "pdfPages": [
+      175
+    ],
+    "printedPages": [
+      460
+    ],
+    "url": "/reference/form-029.pdf",
+    "evidence": [
+      "Name of",
+      "the plaintiff",
+      "Form No.29",
+      "(See Rute No. 63)",
+      "Register of Suits",
+      "Par:iculars of suit Section of the Jct applied",
+      "Name of the def&ldant",
+      "contaning details regarding",
+      "t of the suit, pleaders",
+      "engaged",
+      "Date of report of",
+      "the responsible",
+      "Date Of service of",
+      "on the",
+      "Municipal Body",
+      "Resolution of the",
+      "Municipal Body with date"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 30,
+    "title": "Register of Traveller’s Bungalows",
+    "pdfPages": [
+      176
+    ],
+    "printedPages": [
+      461
+    ],
+    "url": "/reference/form-030.pdf",
+    "evidence": [
+      "Form No 30",
+      "(See Rule NO. 63.69)",
+      "Register Of Traveller's Of Traveller's Bungalow Sarai Dharmashala"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 31,
+    "title": "Register of Production of Town Compost",
+    "pdfPages": [
+      177
+    ],
+    "printedPages": [
+      462
+    ],
+    "url": "/reference/form-031.pdf",
+    "evidence": [
+      "No Of tr•nch",
+      "Date",
+      "the",
+      "Re",
+      "Of",
+      "whether",
+      "Form NO. 31",
+      "(see Rule NO. 63.69)",
+      "ister of Production of Town Com",
+      "Size of the material",
+      "in the trench the",
+      "bleadth x depth",
+      "at the",
+      "t For The Year....",
+      "Date When mated a'",
+      "is ripe ready",
+      "Sin Of the material",
+      "when ready",
+      "a M Söatwe Of",
+      "O\" ker"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 32,
+    "title": "Register of Work Done for Private Individuals",
+    "pdfPages": [
+      178
+    ],
+    "printedPages": [
+      463
+    ],
+    "url": "/reference/form-032.pdf",
+    "evidence": [
+      "Form NO. 32",
+      "(See Rule No.63)",
+      "Register of Work Done For Private Individuals",
+      "Nature Of to be Amount of deposit",
+      "received",
+      "Nunber and date",
+      "of receipt",
+      "Cost 0' work",
+      "Cost of work material"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 33,
+    "title": "Register of Measurement Books",
+    "pdfPages": [
+      179
+    ],
+    "printedPages": [
+      464
+    ],
+    "url": "/reference/form-033.pdf",
+    "evidence": [
+      "Form No.33",
+      "(See Rule No. 63, 137 and 138)",
+      "R ster of Measurement Books",
+      "part I Measurement book",
+      "9, No of Name of to",
+      "Date of",
+      "Year from the last day Ofwhich",
+      "of to be",
+      "coo-Weted",
+      "Renvrks"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 34,
+    "title": "Register of Live Stock",
+    "pdfPages": [
+      180
+    ],
+    "printedPages": [
+      465
+    ],
+    "url": "/reference/form-034.pdf",
+    "evidence": [
+      "Authority Of",
+      "Date Of",
+      "Kind of Animal",
+      "Form No.34",
+      "(See Rule NO. 63",
+      "Register Of Live Stock",
+      "Valte",
+      "Description of animal",
+      "Voucher No and Date",
+      "Signature of Authorised Officer"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 35,
+    "title": "Assessment List Register",
+    "pdfPages": [
+      181
+    ],
+    "printedPages": [
+      466
+    ],
+    "url": "/reference/form-035.pdf",
+    "evidence": [
+      "Form No. 35",
+      "(see Rule No, 63, 327)",
+      "Assessment List R ster",
+      "Name Of the",
+      "Name and of persoru",
+      "to pay",
+      "Date of",
+      "recOpt Of",
+      "Anount of",
+      "tax payable",
+      "Arrumt and",
+      "date from",
+      "Signature of",
+      "Remarks"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 36,
+    "title": "Scale Register",
+    "pdfPages": [
+      182
+    ],
+    "printedPages": [
+      467
+    ],
+    "url": "/reference/form-036.pdf",
+    "evidence": [
+      "Des*riåtion",
+      "Form NO.36",
+      "(See Rule No. 63, 357)",
+      "Scale Re ister",
+      "Sanctk)ned scale from",
+      "Scale pay",
+      "of each",
+      "(Khet than",
+      "A'AhO'itY and",
+      "signature"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 37,
+    "title": "Register of Objection of Assessed Taxes",
+    "pdfPages": [
+      183
+    ],
+    "printedPages": [
+      468
+    ],
+    "url": "/reference/form-037.pdf",
+    "evidence": [
+      "Form NO. 37",
+      "tsee NO. 63 and 332)",
+      "ster Of 0b ection Of Assessed Taxes",
+      "Nan* the",
+      "rum•nt"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 38,
+    "title": "Prescribed Form 38 — title verification pending",
+    "pdfPages": [
+      184
+    ],
+    "printedPages": [
+      469
+    ],
+    "url": "/reference/form-038.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 39,
+    "title": "Register of Increases or Decreases of Assessed Taxes",
+    "pdfPages": [
+      185
+    ],
+    "printedPages": [
+      470
+    ],
+    "url": "/reference/form-039.pdf",
+    "evidence": [
+      "Form No.39",
+      "(See Rule No. 63 )",
+      "Register of Increases or Decreases of Assessed Taxes For The",
+      "Nameof the Department",
+      "Month and",
+      "Narrp of ward",
+      "Orde",
+      "and Stret",
+      "of property"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 40,
+    "title": "Register of Private Connections",
+    "pdfPages": [
+      186
+    ],
+    "printedPages": [
+      471
+    ],
+    "url": "/reference/form-040.pdf",
+    "evidence": [
+      "Form No.40",
+      "(See Rule No. 63 )",
+      "Register Of private Connections",
+      "NO. Of connections",
+      "at the begging year",
+      "Of",
+      "conn«tions",
+      "made during the year",
+      "Domestic",
+      "Senai no. Of",
+      "connetions permanently",
+      "Cut during the year",
+      "Domes tie",
+      "at the end of year"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 41,
+    "title": "Register of House Connections",
+    "pdfPages": [
+      187
+    ],
+    "printedPages": [
+      472
+    ],
+    "url": "/reference/form-041.pdf",
+    "evidence": [
+      "1)",
+      "3)",
+      "4)",
+      "5)",
+      "6)",
+      "Form NO. 41",
+      "(See RukNo. 63)",
+      "Register of House Connection",
+      "Senal no",
+      "Name of street / circle and ward",
+      "Number of premises",
+      "Description of premises",
+      "Name of owners",
+      "Name of applicant"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 42,
+    "title": "Enquiries into Sufficiency of Staff Securities",
+    "pdfPages": [
+      188
+    ],
+    "printedPages": [
+      473
+    ],
+    "url": "/reference/form-042.pdf",
+    "evidence": [
+      "Form No.42",
+      "Rule No. 6.3'",
+      "Register Showing The Results Of Enquiries Made As To Sufficiency of The Securities Furnished By 'Ibe Officers/Servants Of the",
+      ".—Munici al Bod",
+      "Sr. No",
+      "Namc an designation of Amount Of security",
+      "to",
+      "se.•untv",
+      "Amount of",
+      "of security given Namc and address of new",
+      "in I for new",
+      "sureties if any silly;rituted for",
+      "given In",
+      "thc",
+      "places Of the"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 43,
+    "title": "Muster Roll of Daily Labour",
+    "pdfPages": [
+      189
+    ],
+    "printedPages": [
+      474
+    ],
+    "url": "/reference/form-043.pdf",
+    "evidence": [
+      "Form No.43",
+      "Sce Rule No. 6-V",
+      "Muster Real Of Daily L.atu»ur",
+      ". For The Period From",
+      "Total",
+      "Name",
+      "Rate Fr",
+      "Deductions.",
+      "Balance",
+      "Initials am: remarks of paying",
+      "Description of"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 44,
+    "title": "Morning Report of Ward / Section",
+    "pdfPages": [
+      190
+    ],
+    "printedPages": [
+      475
+    ],
+    "url": "/reference/form-044.pdf",
+    "evidence": [
+      "Form No. 44",
+      "(See Rule NO. 63)",
+      "Moming Report of Ward Section No."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 45,
+    "title": "Prescribed Form 45 — title verification pending",
+    "pdfPages": [
+      191
+    ],
+    "printedPages": [
+      476
+    ],
+    "url": "/reference/form-045.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 46,
+    "title": "Sanitary Inspector’s Report of Private Scavenging Service",
+    "pdfPages": [
+      192
+    ],
+    "printedPages": [
+      477
+    ],
+    "url": "/reference/form-046.pdf",
+    "evidence": [
+      "Name of",
+      "Form No. 46",
+      "(See Rule No. 63 )",
+      "Sanitary Inspector's Report of Private Scavenging Service for the week ended.„„",
+      "TO be med in the tax",
+      "In demand",
+      "8",
+      "9",
+      "10"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 47,
+    "title": "Meter Reading Book",
+    "pdfPages": [
+      193
+    ],
+    "printedPages": [
+      478
+    ],
+    "url": "/reference/form-047.pdf",
+    "evidence": [
+      "Form NO.47",
+      "63 )",
+      "Meter Reading Book"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 48,
+    "title": "Summary of Employees’ Attendance / Absentee Statement",
+    "pdfPages": [
+      194
+    ],
+    "printedPages": [
+      479
+    ],
+    "url": "/reference/form-048.pdf",
+    "evidence": [
+      "Form No.48",
+      "(See 63 and 358)",
+      "Summary of Employee's Attendance / Absentee Statement",
+      "Name",
+      "Of employee",
+      "Without",
+      "working",
+      "NO. Of",
+      "p resmt",
+      "NO. Of",
+      "Nature Of",
+      "Sa 'E-tioned",
+      "sarctioræd",
+      "w\"ch salary",
+      "to be given"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 49,
+    "title": "Motor Vehicle Account",
+    "pdfPages": [
+      195
+    ],
+    "printedPages": [
+      480
+    ],
+    "url": "/reference/form-049.pdf",
+    "evidence": [
+      "Form NO.49",
+      "(See Rule No. 63 )",
+      "Motor Vehicle Account"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 50,
+    "title": "Prescribed Form 50 — title verification pending",
+    "pdfPages": [
+      196
+    ],
+    "printedPages": [
+      481
+    ],
+    "url": "/reference/form-050.pdf",
+    "evidence": [
+      "Form No.50"
+    ],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 51,
+    "title": "Statement of Demand Raised / Income Accrued",
+    "pdfPages": [
+      197
+    ],
+    "printedPages": [
+      482
+    ],
+    "url": "/reference/form-051.pdf",
+    "evidence": [
+      "of Department",
+      "Form No. 51",
+      "67,",
+      "Statement of Dernand Raised I Income Accrued",
+      "Date Of raising de-nand",
+      "Particulars",
+      "Sr. Nc",
+      "Account",
+      "Year",
+      "Amount"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 52,
+    "title": "Bill for the Period",
+    "pdfPages": [
+      198
+    ],
+    "printedPages": [
+      483
+    ],
+    "url": "/reference/form-052.pdf",
+    "evidence": [
+      "Form No.52",
+      "(See Rule No. 68, 93 )",
+      "Bill For The Period.",
+      "o...",
+      "ame.. ..",
+      "ddress....",
+      "al No Demand register.",
+      "he amount due from you as per details given herein Rs .",
+      "e 13€x1y V&ithin 1 5 days from the presentation of this bill",
+      "Name of tax",
+      "Account Code Previous arrears",
+      "is reqtnred to be paid to",
+      "Current demand",
+      "Total"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 53,
+    "title": "Bill for Miscellaneous Demands",
+    "pdfPages": [
+      199
+    ],
+    "printedPages": [
+      484
+    ],
+    "url": "/reference/form-053.pdf",
+    "evidence": [
+      "Form No. 53",
+      "(See Rule No. 68)",
+      "Bill For Miscellaneous Demands"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 54,
+    "title": "Receipt",
+    "pdfPages": [
+      200
+    ],
+    "printedPages": [
+      485
+    ],
+    "url": "/reference/form-054.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 55,
+    "title": "Tear-Away Slip for Direct Bank Deposit",
+    "pdfPages": [
+      201
+    ],
+    "printedPages": [
+      486
+    ],
+    "url": "/reference/form-055.pdf",
+    "evidence": [
+      "Danand Notice No",
+      "Form NO.55",
+      "(See Rule NO. 77, 93)",
+      "Tearawa sli",
+      "Name of the Municipal Body ,",
+      "Due Sr. No. in Demand register..."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 56,
+    "title": "Collection Challan",
+    "pdfPages": [
+      202
+    ],
+    "printedPages": [
+      487
+    ],
+    "url": "/reference/form-056.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 57,
+    "title": "Account of Receipt Books",
+    "pdfPages": [
+      203
+    ],
+    "printedPages": [
+      488
+    ],
+    "url": "/reference/form-057.pdf",
+    "evidence": [
+      "Sr. NO.",
+      "Date &",
+      "Recei t",
+      "NO Of",
+      "Form NO. 57",
+      "(See Rule No. 80)",
+      "Account of Receipt",
+      "Books",
+      "Books",
+      "Issue",
+      "Books",
+      "TO whom issued",
+      "(Designation)",
+      "Signature of receipient"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 58,
+    "title": "Stock Account of Face Value Tickets",
+    "pdfPages": [
+      204
+    ],
+    "printedPages": [
+      489
+    ],
+    "url": "/reference/form-058.pdf",
+    "evidence": [
+      "Form No.58",
+      "(see Rule NO. 88 )",
+      "Stock Account of Face Value Tickets",
+      "Face value tickets for toll / pilgrim tax etc",
+      "Denomination of ticket paise",
+      "enin balan",
+      "ecei",
+      "Pvlunicipal Council",
+      "s",
+      "Under whose",
+      "Month &"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 59,
+    "title": "Receipt Voucher",
+    "pdfPages": [
+      205
+    ],
+    "printedPages": [
+      490
+    ],
+    "url": "/reference/form-059.pdf",
+    "evidence": [
+      "Form NO.59"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 60,
+    "title": "Contra Entry Voucher",
+    "pdfPages": [
+      206
+    ],
+    "printedPages": [
+      491
+    ],
+    "url": "/reference/form-060.pdf",
+    "evidence": [
+      "Account",
+      "Particulars",
+      "Form NO.60",
+      "(See Rule No. 97, 476 )",
+      "Contra Ent voucher",
+      "Amount",
+      "Voucher No",
+      "Particulars",
+      "Amount"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 61,
+    "title": "Measurement Book",
+    "pdfPages": [
+      207
+    ],
+    "printedPages": [
+      492
+    ],
+    "url": "/reference/form-061.pdf",
+    "evidence": [
+      "Form NO. 61",
+      "tsee Rule No. 137"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 62,
+    "title": "Completion Report / Certificate",
+    "pdfPages": [
+      208
+    ],
+    "printedPages": [
+      493
+    ],
+    "url": "/reference/form-062.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 63,
+    "title": "Claim Form",
+    "pdfPages": [
+      209
+    ],
+    "printedPages": [
+      494
+    ],
+    "url": "/reference/form-063.pdf",
+    "evidence": [
+      "Mo..",
+      "Name of the claimant",
+      "On account Of",
+      "Big details „",
+      "Form No.63",
+      "144 )",
+      "particulars Of as p«",
+      "attach",
+      "I Fint Runnetg / Final"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 64,
+    "title": "Payment Voucher for Works and Supplies",
+    "pdfPages": [
+      210
+    ],
+    "printedPages": [
+      495
+    ],
+    "url": "/reference/form64-gazette-original.pdf",
+    "evidence": [
+      "Form No. 64",
+      "P Ont Voucher Works a Su nes"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "new_bilingual_blank_and_filled_forms_with_explicit_archived_gazette_original",
+    "mappingVerified": false
+  },
+  {
+    "number": 65,
+    "title": "Statement of Disallowances",
+    "pdfPages": [
+      211
+    ],
+    "printedPages": [
+      496
+    ],
+    "url": "/reference/form-065.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 66,
+    "title": "Acquittance Roll for Pay or Travelling Allowance",
+    "pdfPages": [
+      212
+    ],
+    "printedPages": [
+      497
+    ],
+    "url": "/reference/form-066.pdf",
+    "evidence": [
+      "Form NO. 66",
+      "(see Ruye NO 169. 350)",
+      "ittancc Roll For Permanent/ Tern orar Establishment For Payor Travellin Allowance",
+      "Names",
+      "2",
+      "3",
+      "Net Amount Dated signature (With starnp where necessary)",
+      "Item to be noted as such and attested",
+      "4"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 67,
+    "title": "Stop Payment Order",
+    "pdfPages": [
+      213
+    ],
+    "printedPages": [
+      498
+    ],
+    "url": "/reference/form-067.pdf",
+    "evidence": [
+      "Form No. 67",
+      "(See Rule No. 177)",
+      "Stop Payment Order",
+      "Date..",
+      "o,",
+      "The Manager",
+      "Bank"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 68,
+    "title": "Indemnity Bond",
+    "pdfPages": [
+      214
+    ],
+    "printedPages": [
+      499
+    ],
+    "url": "/reference/form-068.pdf",
+    "evidence": [
+      "Form NO.68",
+      "(See Rule No 1S4)",
+      "Indermity Bond",
+      "KNOW ALL MEN BY THESE PRESENTS •ITIAT 1. (a)",
+      ". the widow / the son of",
+      "Resident Of (b)"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 69,
+    "title": "Stamp Account",
+    "pdfPages": [
+      215
+    ],
+    "printedPages": [
+      500
+    ],
+    "url": "/reference/form-069.pdf",
+    "evidence": [
+      "Form No. 69",
+      "(See Rule No. 248)",
+      "Stamp Account For The Year...„."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 70,
+    "title": "Material Receipt Note",
+    "pdfPages": [
+      216
+    ],
+    "printedPages": [
+      501
+    ],
+    "url": "/reference/form-070.pdf",
+    "evidence": [
+      "Form NO.70",
+      "(see 253",
+      "Mata-id",
+      "Material",
+      "receipt Note No.",
+      "Requisition NO."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 71,
+    "title": "Material Requisition Note",
+    "pdfPages": [
+      217
+    ],
+    "printedPages": [
+      502
+    ],
+    "url": "/reference/form-071.pdf",
+    "evidence": [
+      "Form No. 71",
+      "(See Rule No. 258,",
+      "Material Requisition Note",
+      "Book No — Requisition Form No",
+      "Name Of the person to whom materials are to be handed over.",
+      "To..m........m......"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 72,
+    "title": "Material Issue Note",
+    "pdfPages": [
+      218
+    ],
+    "printedPages": [
+      503
+    ],
+    "url": "/reference/form-072.pdf",
+    "evidence": [
+      "Form No. 72",
+      "(See Rule NO 259, 476)",
+      "Material Issue Note",
+      "Date Material",
+      "Material issue r»te",
+      "Requisition NO."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 73,
+    "title": "Report of Closing Stock",
+    "pdfPages": [
+      219
+    ],
+    "printedPages": [
+      504
+    ],
+    "url": "/reference/form-073.pdf",
+    "evidence": [
+      "Form No. 73",
+      "(See Rute No 274, 373)",
+      "Re O rt of Closi Stock",
+      "Name of the Department",
+      "Date of physical verification",
+      "Date of reconciliation of"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 74,
+    "title": "Register of Notices and Warrant Fees",
+    "pdfPages": [
+      220
+    ],
+    "printedPages": [
+      505
+    ],
+    "url": "/reference/form-074.pdf",
+    "evidence": [
+      "Form No. 74",
+      "(See Rule No. 329)",
+      "ister Of Notices & Warrant Fees",
+      "Name of the taxpayer",
+      "Amount",
+      "due",
+      "Sr. No. of",
+      "Notice",
+      "Date of",
+      "Recoverv",
+      "Amount of",
+      "pt no and",
+      "Notice Fee",
+      "Interesl",
+      "Rs.",
+      "Amount",
+      "Written Off",
+      "Sr.No",
+      "of",
+      "Warrant",
+      "Issue",
+      "Service"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 75,
+    "title": "Pay Bill and Acquittance Roll",
+    "pdfPages": [
+      221,
+      222,
+      223
+    ],
+    "printedPages": [
+      506,
+      507,
+      508
+    ],
+    "url": "/reference/form-075.pdf",
+    "evidence": [
+      "P",
+      "or post",
+      "Form No. 75",
+      "t see Rule N.350",
+      "bill and A ittance Roll of The Permanent Tern ora Establishment Of The Munic",
+      "I Council For The Month",
+      "Of past",
+      "Name ot incumbent Name\"' Post Basic pay",
+      "3",
+      "Officiating Pay",
+      "6",
+      "7",
+      "DeMness",
+      "8",
+      "Dearness",
+      "a •owance",
+      "Additional",
+      "allowance",
+      "Conversattty Transaction"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_main_salary_tables_populated_with_continuations_and_component_annexures_acceptance_pending",
+    "mappingVerified": false
+  },
+  {
+    "number": 76,
+    "title": "Prescribed Form 76 — title verification pending",
+    "pdfPages": [
+      224
+    ],
+    "printedPages": [
+      509
+    ],
+    "url": "/reference/form-076.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 77,
+    "title": "Travelling Bill for Establishment",
+    "pdfPages": [
+      225
+    ],
+    "printedPages": [
+      510
+    ],
+    "url": "/reference/form-077.pdf",
+    "evidence": [
+      "Form No. 77",
+      "(See 360)",
+      "Travell Bill For Establishment",
+      "The Month Of.",
+      "Head Actual",
+      "D ev«tment",
+      "Station I.»te",
+      "Kira",
+      "rail",
+      "Hour",
+      "6",
+      "9"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 78,
+    "title": "Prescribed Form 78 — title verification pending",
+    "pdfPages": [
+      226
+    ],
+    "printedPages": [
+      511
+    ],
+    "url": "/reference/form-078.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 79,
+    "title": "Schedule to Salary Reserve Fund",
+    "pdfPages": [
+      227
+    ],
+    "printedPages": [
+      512
+    ],
+    "url": "/reference/form-079.pdf",
+    "evidence": [
+      "Date",
+      "Form No. 79",
+      "(See Rule No. 366)",
+      "Schedule to Salary Reserve Fund",
+      "Municipal Council",
+      "Amount deposited in salary Interest on Total",
+      "Grand Total with Opening Balance",
+      "Date",
+      "Fixed and"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 80,
+    "title": "Balance Sheet",
+    "pdfPages": [
+      228
+    ],
+    "printedPages": [
+      513
+    ],
+    "url": "/reference/form-080.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 81,
+    "title": "Income and Expenditure Account",
+    "pdfPages": [
+      229
+    ],
+    "printedPages": [
+      514
+    ],
+    "url": "/reference/form-081.pdf",
+    "evidence": [
+      "Account",
+      "Form No.81",
+      "(See Rule NO.387)",
+      "Incorne and Expenditure Account for the year ended",
+      "Item/ Head of Account",
+      "INCOME",
+      "Tax Revenue",
+      "Assigned Revenue and Compensation",
+      "Revenue Grants, Contributions and Subsidies",
+      "Rental Income from Municipal Progkrties",
+      "Fees,User Charges & Fines",
+      "Schedule Previous Year Current Year"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 82,
+    "title": "Receipts and Payments Account",
+    "pdfPages": [
+      230
+    ],
+    "printedPages": [
+      515
+    ],
+    "url": "/reference/form-082.pdf",
+    "evidence": [],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 83,
+    "title": "Cash Flow Statement",
+    "pdfPages": [
+      231
+    ],
+    "printedPages": [
+      516
+    ],
+    "url": "/reference/form-083.pdf",
+    "evidence": [
+      "Form No. 83",
+      "(See Rule No 387",
+      "Cash Flow statement",
+      "previous",
+      "2",
+      "3",
+      "a. Cash flows from operating activities",
+      "surplus/ (deficit) over",
+      "Ad •ustmcnts for",
+      "Depreciation",
+      "Interest &",
+      ",css."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 84,
+    "title": "Budget Estimate",
+    "pdfPages": [
+      232,
+      233,
+      234
+    ],
+    "printedPages": [
+      517,
+      518,
+      519
+    ],
+    "url": "/reference/form-084.pdf",
+    "evidence": [
+      "Form No. 84",
+      "( Rule 405 )",
+      "Esinute For The",
+      "Actuals for last •.tne",
+      "estimate the Total 3udget",
+      "current •r",
+      "—timate",
+      "tera ning",
+      "dec rease",
+      "PART",
+      "REVENUE RECEIPTS",
+      "A Tax Revenue",
+      "nsobd"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 85,
+    "title": "Prescribed Form 85 — title verification pending",
+    "pdfPages": [
+      235
+    ],
+    "printedPages": [
+      520
+    ],
+    "url": "/reference/form-085.pdf",
+    "evidence": [
+      "Form No.85"
+    ],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 86,
+    "title": "Prescribed Form 86 — title verification pending",
+    "pdfPages": [
+      236
+    ],
+    "printedPages": [
+      521
+    ],
+    "url": "/reference/form-086.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 87,
+    "title": "Salary and Wages Budget Provision Statement",
+    "pdfPages": [
+      237
+    ],
+    "printedPages": [
+      522
+    ],
+    "url": "/reference/form-087.pdf",
+    "evidence": [
+      "Form No.87",
+      "(See Rule Na41*)",
+      "Statement Showing The Details of Provision For Salary And Wages Provided For In The Budget",
+      "For"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 88,
+    "title": "Public Works Budget Statement",
+    "pdfPages": [
+      238
+    ],
+    "printedPages": [
+      523
+    ],
+    "url": "/reference/form-088.pdf",
+    "evidence": [
+      "Form No. 88"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 89,
+    "title": "Trust Funds Budget Statement",
+    "pdfPages": [
+      239
+    ],
+    "printedPages": [
+      524
+    ],
+    "url": "/reference/form-089.pdf",
+    "evidence": [
+      "Form No.89"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 90,
+    "title": "Prescribed Form 90 — title verification pending",
+    "pdfPages": [
+      240
+    ],
+    "printedPages": [
+      525
+    ],
+    "url": "/reference/form-090.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 91,
+    "title": "Pension Register",
+    "pdfPages": [
+      241
+    ],
+    "printedPages": [
+      526
+    ],
+    "url": "/reference/form-091.pdf",
+    "evidence": [
+      "Form NO.91",
+      "Pension Register",
+      "N Of",
+      "Ordors the pension."
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 92,
+    "title": "Pension Payment Order",
+    "pdfPages": [
+      242,
+      243
+    ],
+    "printedPages": [
+      527,
+      528
+    ],
+    "url": "/reference/form-092.pdf",
+    "evidence": [
+      "Form No.92",
+      "(See Appendix IV. K.)",
+      "Pension Payment Order",
+      "Place signature of",
+      "Pensioner on thc first payment made",
+      "PENSION PORTION",
+      "lass ofpension Personal",
+      "and date of order i&ntitiwtion",
+      "Height",
+      "Date Of",
+      "approximate",
+      "Residence",
+      "showing",
+      "Amount of",
+      "on thlv pens'"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 93,
+    "title": "Prescribed Form 93 — title verification pending",
+    "pdfPages": [
+      244,
+      245
+    ],
+    "printedPages": [
+      529,
+      530
+    ],
+    "url": "/reference/form-093.pdf",
+    "evidence": [],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 94,
+    "title": "Half-Yearly Declaration of Female Pensioners",
+    "pdfPages": [
+      246
+    ],
+    "printedPages": [
+      531
+    ],
+    "url": "/reference/form-094.pdf",
+    "evidence": [
+      "Form No. 94",
+      "( See Appendix / V. NJ",
+      "Half Yearly Declaration of Female Pensioners Whose Pensions Are",
+      "Terminable On Their Marriage or Remarriage",
+      "'Illis certificate is to be attached to the pension bills for December & June.",
+      "Pension payment order...",
+      "J hereby declare that I am not married and that I have not been married during the half-year"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 95,
+    "title": "Pension Payment Order Register",
+    "pdfPages": [
+      247
+    ],
+    "printedPages": [
+      532
+    ],
+    "url": "/reference/form-095.pdf",
+    "evidence": [
+      "Form No. 95",
+      "(See Appendix TV. P)",
+      "Pension Payment Order Register",
+      "Number of pen Sion",
+      "payment order",
+      "1",
+      "Name of pensioner",
+      "2",
+      "Amount",
+      "Remarks & Signature of",
+      "Authorised Omoer",
+      "4"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 96,
+    "title": "Register of Gratuity",
+    "pdfPages": [
+      248
+    ],
+    "printedPages": [
+      533
+    ],
+    "url": "/reference/form-096.pdf",
+    "evidence": [
+      "Form No. 96",
+      "(See Appendix IV, R",
+      "Register Of Gratuity",
+      "MajorHead,......,. ,"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 97,
+    "title": "Prescribed Form 97 — title verification pending",
+    "pdfPages": [
+      249
+    ],
+    "printedPages": [
+      534
+    ],
+    "url": "/reference/form-097.pdf",
+    "evidence": [
+      "Form No 97",
+      "( See Appendix IV, T)"
+    ],
+    "titleReview": "pending",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 98,
+    "title": "Provident Fund Ledger",
+    "pdfPages": [
+      250
+    ],
+    "printedPages": [
+      535
+    ],
+    "url": "/reference/form-098.pdf",
+    "evidence": [
+      "Form No. 98",
+      "(See Appendix V. C & E.)",
+      "Provident Fund Ledger",
+      "Pav on 31st",
+      "Subscription",
+      "des•",
+      "Contribution Refund of",
+      "Total",
+      "Withdrawals",
+      "Monthly balance Of",
+      "Remarks"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 99,
+    "title": "Broad Sheet of the Provident Fund",
+    "pdfPages": [
+      251
+    ],
+    "printedPages": [
+      536
+    ],
+    "url": "/reference/form-099.pdf",
+    "evidence": [
+      "Form NO. 99",
+      "(See Appendix V. C.)",
+      "Broad Sheet of the Provident Fund For The Year",
+      "Receipts in the month"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 100,
+    "title": "Provident Fund Day Book",
+    "pdfPages": [
+      252
+    ],
+    "printedPages": [
+      537
+    ],
+    "url": "/reference/form-100.pdf",
+    "evidence": [
+      "Form NO. 100",
+      "(See Appendix V, E)",
+      "Provident Fund Day Book",
+      "Date",
+      "Members",
+      "Contribution of",
+      "Refund of",
+      "Interest on",
+      "Interest on",
+      "Total",
+      "Grand Total with"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  },
+  {
+    "number": 101,
+    "title": "Licence",
+    "pdfPages": [
+      253
+    ],
+    "printedPages": [
+      538
+    ],
+    "url": "/reference/form-101.pdf",
+    "evidence": [
+      "Form NO. 101",
+      "(See Rule No. 69)",
+      "License"
+    ],
+    "titleReview": "source cross-check",
+    "layoutStatus": "original_template_with_separate_working_schedule",
+    "mappingVerified": false
+  }
+]
