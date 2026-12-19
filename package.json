@@ -1,5 +1,6 @@
 {
-  "name": "municipalaccounting",
+  "name": "municipal_accounting",
+  "productName": "Municipal_Accounting",
   "version": "0.7.0",
   "private": true,
   "engines": {
