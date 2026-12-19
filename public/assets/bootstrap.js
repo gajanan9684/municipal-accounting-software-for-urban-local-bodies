@@ -14,7 +14,7 @@
     var root = document.getElementById('root');
     root.replaceChildren();
     var box = document.createElement('main'); box.className = 'startup-screen';
-    var h = document.createElement('h1'); h.textContent = 'Nagar Ledger could not finish opening'; box.appendChild(h);
+    var h = document.createElement('h1'); h.textContent = 'Municipalaccounting could not finish opening'; box.appendChild(h);
     var p = document.createElement('p'); p.textContent = 'Your council database has not been reset or replaced. The exact error is shown below.'; box.appendChild(p);
     var pre = document.createElement('pre'); pre.textContent = message; box.appendChild(pre);
     var reload = document.createElement('button'); reload.className = 'btn primary'; reload.textContent = 'Reload application'; reload.onclick = function () { window.location.reload(); }; box.appendChild(reload);

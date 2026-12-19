@@ -14,7 +14,7 @@ const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,origin);res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' blob:; object-src 'self' blob:; base-uri 'none'; form-action 'self'; frame-ancestors 'self'");
   if(req.method==='POST'&&req.headers.origin!==origin)return json(res,403,{error:'Only the local desktop app may submit requests.'});
   const actor=store.authenticate(token(req));
-  if(url.pathname==='/api/status')return json(res,200,{application:'NagarLedgerOffline',version:'0.6.1',setupRequired:store.db.prepare('SELECT count(*) n FROM users').get().n===0,actor,modules,roles});
+  if(url.pathname==='/api/status')return json(res,200,{application:'NagarLedgerOffline',version:'0.6.2',setupRequired:store.db.prepare('SELECT count(*) n FROM users').get().n===0,actor,modules,roles});
   if(url.pathname==='/api/startup-error'&&req.method==='POST'){const p=await body(req,10000),file=path.join(dir,'startup-errors.log');if(fs.existsSync(file)&&fs.statSync(file).size>1000000)fs.renameSync(file,file+'.previous');fs.appendFileSync(file,JSON.stringify({at:new Date().toISOString(),phase:String(p.phase||'startup').slice(0,50),message:String(p.message||'').slice(0,1500),stack:String(p.stack||'').slice(0,5000)})+'\n');return json(res,200,{ok:true});}
   if(url.pathname==='/api/setup'&&req.method==='POST'){store.setup(await body(req));return json(res,200,{ok:true});}
   if(url.pathname==='/api/login'&&req.method==='POST'){const p=await body(req,10000),key=String(p.username||'').toLowerCase(),a=attempts.get(key)||{n:0,since:Date.now()};if(Date.now()-a.since>15*60000){a.n=0;a.since=Date.now();}if(a.n>=5)throw Error('Too many attempts. Wait 15 minutes before trying again.');try{const t=store.login(String(p.username||''),String(p.password||''));attempts.delete(key);return json(res,200,{ok:true},{'Set-Cookie':`nagar_session=${t}; HttpOnly; SameSite=Strict; Path=/; Max-Age=43200`});}catch(e){a.n++;attempts.set(key,a);throw e;}}
@@ -42,5 +42,5 @@ const server=http.createServer(async(req,res)=>{
   const requested=decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname),base=path.join(root,'public'),file=path.resolve(base,'.'+requested);if(!file.startsWith(base+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-cache'});fs.createReadStream(file).pipe(res);
  }catch(e){json(res,400,{error:e.message});}
 });
-server.listen(port,'127.0.0.1',()=>console.log(`Nagar Ledger offline: ${origin}`));
+server.listen(port,'127.0.0.1',()=>console.log(`Municipalaccounting offline: ${origin}`));
 for(const sig of ['SIGINT','SIGTERM'])process.on(sig,()=>server.close(()=>{store.close();process.exit(0);}));

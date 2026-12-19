@@ -18,7 +18,7 @@ const currency=n=>(Number(n)/100).toLocaleString('en-IN',{minimumFractionDigits:
 export async function form64Pdf(v,state,language='en',demo=false,options={}){
  if(!labels[language])throw Error('Choose English or Marathi.');const t=labels[language],mr=language==='mr',blank=options.blank===true,doc=await PDFDocument.create();doc.registerFontkit(fontkit);
  const response=await fetch('/fonts/NotoSansDevanagari-Regular.ttf');if(!response.ok)throw Error('The local voucher font is unavailable.');const font=await doc.embedFont(await response.arrayBuffer(),{subset:true});
- doc.setTitle((blank?t.form:'Payment Voucher Version 2')+(blank?' - '+(mr?'कोरा नमुना':'Blank format'):' - '+v.ref));doc.setSubject(t.title);doc.setAuthor(state.settings.name);doc.setCreator('Nagar Ledger Desktop');
+ doc.setTitle((blank?t.form:'Payment Voucher Version 2')+(blank?' - '+(mr?'कोरा नमुना':'Blank format'):' - '+v.ref));doc.setSubject(t.title);doc.setAuthor(state.settings.name);doc.setCreator('Municipalaccounting');
  const W=595.28,H=841.89,compact=blank,tight=options.fitTwoPages===true,M=compact?24:(tight?22:36),C=W-2*M,bottom=compact?H-30:(tight?H-28:H-48),ink=rgb(.08,.10,.12),grey=rgb(.38,.42,.45),border=rgb(.58,.61,.63),shade=rgb(.95,.96,.97);let page,y,pageCount=0;
  const size=compact?(mr?7.5:7.2):(tight?(mr?7.4:7.1):(mr?9.5:9)),lineHeight=size*(tight?1.22:1.45);
  const displayAmount=n=>blank?'________________':currency(n),displayWords=n=>blank?'________________________________':amountInWords(n,language);

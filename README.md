@@ -1,6 +1,6 @@
-# Municipal Accounting Software for Urban Local Bodies
+# Municipalaccounting
 
-Nagar Ledger is a local municipal accounting application for Windows. It includes officer sign-ins, voucher approvals, budgeting, payroll, bank accounts, and grant registers. The application stores records in a local SQLite database.
+Municipalaccounting is a local municipal accounting application for Windows. It includes officer sign-ins, voucher approvals, budgeting, payroll, bank accounts, and grant registers. The application stores records in a local SQLite database.
 
 ## Run from source
 
