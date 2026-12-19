@@ -1,5 +1,6 @@
 import'regenerator-runtime/runtime.js';import{PDFDocument,StandardFonts}from'pdf-lib';import fontkit from'@pdf-lib/fontkit';
-import{voucherPdf as legacyVoucherPdf}from'../../municipal-accounts/lib/pdf.ts';
+// Older formats use the bundled renderer, which is shipped with the desktop app.
+import{voucherPdf as legacyVoucherPdf}from'../public/assets/reports-CMEMCG7G.js';
 import{form64Pdf}from'./form64-pdf.jsx';
 import{compactForm64Pdf}from'./form64-compact-pdf.jsx';
 export async function voucherPdf(v,state,demo=false,form='64',language='en'){return form==='64'?form64Pdf(v,state,language,demo,{fitTwoPages:true}):legacyVoucherPdf(v,state,demo,form)}

@@ -1,0 +1,30 @@
+name: Accounting checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm test
+      - run: node --check public/review.js
+      - run: node --check public/assets/app.js
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - run: node --check public/assets/app.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-app-${{ matrix.os }}
+          path: public/assets/app.js
+          if-no-files-found: error
+          retention-days: 7

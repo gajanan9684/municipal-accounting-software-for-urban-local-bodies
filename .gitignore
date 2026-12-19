@@ -7,3 +7,4 @@
 *.nlbackup
 *.log
 .env*
+/pilot-data/
