@@ -18,7 +18,7 @@ buildSync({
   outdir: 'public/assets',
   bundle: true,
   format: 'esm',
-  splitting: true,
+  splitting: false,
   platform: 'browser',
   target: ['chrome120'],
   minify: true,
