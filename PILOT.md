@@ -28,3 +28,12 @@ The 80 local checks used Node 24 and disposable SQLite data. The suite covers co
 The GitHub workflow defines Windows and Linux runs after publication. These runs, live browser interaction, a fresh dependency installation and frontend rebuild, Windows launcher operation, and council sign-off remain outstanding. The packaged assets include the corresponding sidebar and PDF renderer changes. The existing bundled renderer supplies legacy formats during source builds. Keep it available.
 
 Before rollout, reconcile a pilot month against the independent cashbook, bank statements, grants and budget registers. Inspect every exception and confirm opening balances, payroll, ledger totals, year-end carry-forward and print layouts. This build does not certify statutory compliance.
+
+
+### Verification update (19 December 2026)
+
+GitHub Actions run 50516489915 passed on Windows and Linux with Node 24, including dependency installation, a fresh build, tests and a syntax check. The fresh CI-built bundle was not runtime-smoke-tested.
+
+An isolated Windows pilot using packaged prebuilt assets and an existing Node 24 runtime launched successfully. Synthetic sign-in, local bill and voucher creation, and English and Marathi Form 64 PDF generation were smoke-tested. This was not a complete accounting or deployment validation.
+
+This update supersedes the earlier outstanding-check paragraph. Council reconciliation and sign-off, Windows distribution validation, and runtime verification of the freshly rebuilt bundle remain outstanding. This is a pilot release candidate, not a certified production release.
