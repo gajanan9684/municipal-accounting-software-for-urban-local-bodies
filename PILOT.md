@@ -1,4 +1,4 @@
-# Municipalaccounting 0.7.0-rc.1
+# Municipalaccounting 0.7.0
 
 Pilot based on the v0.6.2 GitHub tree at d036ca03fabeb4f95a18a7f804a5294f3eaf968e. This package contains source, browser assets and tests. It does not bundle Node.js or a compiled Windows executable.
 

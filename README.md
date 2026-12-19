@@ -1,6 +1,6 @@
 # Municipalaccounting
 
-**0.7.0-rc.1** · [Windows pilot instructions, financial review and limitations](PILOT.md)
+**0.7.0** · [Windows pilot instructions, financial review and limitations](PILOT.md)
 
 Municipalaccounting is a local municipal accounting application for Windows. It includes officer sign-ins, voucher approvals, budgeting, payroll, bank accounts, and grant registers. The application stores records in a local SQLite database.
 
