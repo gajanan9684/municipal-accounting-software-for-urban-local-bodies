@@ -26,7 +26,7 @@ export async function form64Pdf(v,state,language='en',demo=false,options={}){
  const textAt=(text,x,top,fs=size,color=ink)=>page.drawText(clean(text),{x,y:H-top-fs,font,size:fs,color});
  const rule=(top)=>page.drawLine({start:{x:M,y:H-top},end:{x:W-M,y:H-top},thickness:.55,color:border});
  const approved=['approved','paid'].includes(v.status),status=blank?'':demo?(mr?'नमुना - अधिकृत वापरासाठी नाही':'SAMPLE - NOT FOR OFFICIAL USE'):v.status==='paid'?t.paid:approved?t.approved:v.status==='returned'?t.returned:t.draft;
- const councilHeader=mr?'नगर परिषद इंदापूर':'MUNICIPAL COUNCIL INDAPUR';
+ const councilHeader=state.settings.name;
  function centered(text,top,fs){const value=clean(text),width=font.widthOfTextAtSize(value,fs);textAt(value,(W-width)/2,top,fs)}
  function newPage(){page=doc.addPage([W,H]);pageCount++;let top=tight?16:24;centered(councilHeader,top,tight?10:12);top+=tight?15:19;if(pageCount===1){centered(t.form,top,tight?10:12);top+=tight?15:19;for(const l of wrap(t.rule,C,tight?7:8)){centered(l,top,tight?7:8);top+=tight?9:13}for(const l of wrap(t.title,C,tight?10:12)){centered(l,top,tight?10:12);top+=tight?14:19}}else{centered(t.form+' - '+t.continuation,top,tight?8.5:10);top+=tight?13:17}if(!blank){textAt(t.reference+': '+v.ref+' | '+v.date,M,top,tight?7:8);top+=tight?10:14;}for(const l of wrap(status,C,tight?7:8)){textAt(l,M,top,tight?7:8,grey);top+=tight?9:13}rule(top+2);y=top+(tight?10:15);}
  const ensure=h=>{if(y+h>bottom)newPage()};

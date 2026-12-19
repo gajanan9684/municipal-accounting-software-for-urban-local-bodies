@@ -4,7 +4,7 @@ function required(value,label,max=200){if(typeof value!=='string'||!value.trim()
 function date(value){if(!/^\d{4}-\d{2}-\d{2}$/.test(value||'')||new Date(value+'T12:00:00Z').toISOString().slice(0,10)!==value)throw Error('Choose a valid opening date.');return value;}
 function init(store){
  const db=store.db;
- if(!db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='bank_accounts'").get()&&db.prepare('SELECT count(*) n FROM users').get().n){const folder=path.join(store.dir,'backups');fs.mkdirSync(folder,{recursive:true});fs.writeFileSync(path.join(folder,'before-bank-upgrade-'+Date.now()+'.sqlite'),Buffer.from(db.serialize()));}
+ if(!db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='bank_accounts'").get()&&db.prepare('SELECT count(*) n FROM users').get().n){const folder=path.join(store.dir,'backups');fs.mkdirSync(folder,{recursive:true});fs.writeFileSync(path.join(folder,'before-bank-upgrade-'+Date.now()+'.sqlite'),store.snapshot());}
  db.exec(`CREATE TABLE IF NOT EXISTS bank_accounts(
  id TEXT PRIMARY KEY,bank_code TEXT NOT NULL UNIQUE,bank_name TEXT NOT NULL,branch TEXT NOT NULL,
  account_name TEXT NOT NULL,account_number TEXT NOT NULL,ifsc TEXT NOT NULL,account_type TEXT NOT NULL,
@@ -24,9 +24,16 @@ function init(store){
 const methods={
  bankAccount(id){return this.db.prepare('SELECT * FROM bank_accounts WHERE id=?').get(id);},
  chequeSeries(bankId){return this.db.prepare('SELECT * FROM cheque_series WHERE bank_account_id=? ORDER BY prefix,start_number').all(bankId);},
- usedChequeNumbers(bankId,excludeVoucherId=null){const rows=this.docs('vouchers').filter(v=>v.payment?.mode==='Bank'&&v.payment?.bankAccountId===bankId&&v.id!==excludeVoucherId);return new Set(rows.map(v=>String(v.payment.reference||'')));},
+ usedChequeNumbers(bankId,excludeVoucherId=null){const used=new Set();
+  for(const v of this.docs('vouchers')){
+   const items=(v.cancellations||[]).map(c=>c.payment);
+   if(v.id!==excludeVoucherId)items.push(v.payment);
+   for(const p of items)if(p?.mode==='Bank'&&p.bankAccountId===bankId)used.add(String(p.reference));
+  }
+  return used;
+ },
  availableChequeNumbers(bankId,excludeVoucherId=null){const used=this.usedChequeNumbers(bankId,excludeVoucherId),out=[];for(const s of this.chequeSeries(bankId)){const limit=Math.min(s.end_number,s.start_number+4999);for(let n=s.start_number;n<=limit;n++){const ref=`${s.prefix||''}${n}`;if(!used.has(ref))out.push(ref);}}return out;},
- validateChequeNumber(bankId,reference,excludeVoucherId=null){const ref=String(reference||'').trim();if(!/^\d{1,20}$/.test(ref))throw Error('Select a valid cheque number from the registered cheque series.');const n=Number(ref),series=this.chequeSeries(bankId).find(s=>!s.prefix&&n>=s.start_number&&n<=s.end_number);if(!series)throw Error('This cheque number is outside the registered series for the selected bank account.');if(this.usedChequeNumbers(bankId,excludeVoucherId).has(ref))throw Error('This cheque number has already been used. Select an available cheque number.');return ref;},
+ validateChequeNumber(bankId,reference,excludeVoucherId=null){const ref=String(reference||'').trim();if(!/^\d{1,20}$/.test(ref))throw Error('Select a valid cheque number from the registered cheque series.');const n=Number(ref),series=this.chequeSeries(bankId).find(s=>!s.prefix&&n>=s.start_number&&n<=s.end_number);if(!series)throw Error('This cheque number is outside the registered series for the selected bank account.');if([...this.usedChequeNumbers(bankId,excludeVoucherId)].some(x=>Number(x)===n))throw Error('This cheque number has already been used. Select an available cheque number.');return ref;},
  addChequeSeries(actor,p){
   if(!['cashier','chief','accounts'].includes(actor.role))throw Error('Cashier, Accounts Officer or Chief Officer access required.');
   const bank=this.bankAccount(p.bankAccountId);if(!bank)throw Error('Choose a registered council bank account.');

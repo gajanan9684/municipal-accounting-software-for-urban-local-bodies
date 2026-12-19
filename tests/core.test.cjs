@@ -63,6 +63,60 @@ test('Coverage inventory has 101 unique forms, a source gap and two bundled blan
  }
  assert.deepEqual(manifest.missingRequestedRange, [539, 666]);
 });
+const {review}=require('../app/review.cjs');
+test('Reversals cannot predate a journal or undo a reversal',()=>{
+ const j=db.action(accounts,'journal.post',{date:today(),fund:'General Fund',narrative:'Synthetic',lines:[{code:'0304810',debit:5,credit:0},{code:'0303630',debit:0,credit:5}]});
+ const day=new Date(Date.parse(today())-86400000).toISOString().slice(0,10);
+ const undo=id=>db.action(chief,'journal.reverse',{id,reason:'Synthetic',date:today()});
+ assert.throws(()=>db.action(chief,'journal.reverse',{id:j.id,date:day,reason:'Synthetic'}),/predate/);
+ assert.throws(()=>undo(undo(j.id).id),/independently/);
+});
+test('Prior-year allocations, transfers and new heads freeze on closure',()=>{
+ const fy='2023-24',add=account=>db.action(accounts,'payment.budget',{account,fy,fund:'General Fund',amount:10000,openingUsed:0,sanction:'Synthetic'});
+ add('0302215');add('0102211');
+ const [a,b]=db.docs('budgets').filter(x=>x.fy===fy);
+ db.action(chief,'year.close',{year:fy,reference:'Synthetic'});
+ assert.throws(()=>add('0302219'),/closed/);
+ assert.throws(()=>db.action(accounts,'budget.update',{id:a.id,amount:20000}),/closed/);
+ assert.throws(()=>db.action(chief,'budget.transfer',{from:a.id,to:b.id,amount:10,reference:'Test'}),/closed/);
+});
+test('Budget floor counts commitments once and rejects a one-paisa shortfall',()=>{
+ const b=db.docs('budgets').find(x=>x.account==='0302215'&&x.fy===domain.fy(today()));
+ assert.throws(()=>db.action(accounts,'budget.update',{id:b.id,amount:9999}),/commitments/);
+ db.action(accounts,'budget.update',{id:b.id,amount:10000});
+ const row=review(db,auditor).budgets.find(x=>x.account===b.account);
+ assert.deepEqual([row.actual,row.used,row.available,row.variance],[10000,10000,0,0]);
+ assert.throws(()=>review(db,hod),/access/);
+ assert.equal(review(db,accounts).payments.length,0);
+});
+test('Voucher cancellation rolls back on failure, restores liability and permits a fresh cheque',()=>{
+ const current=()=>db.paymentState().vouchers[0],paid=current();
+ for(const j of db.db.prepare("SELECT id FROM journals WHERE source LIKE 'voucher-%'").all()){
+   assert.throws(()=>db.action(chief,'journal.reverse',{id:j.id,date:today(),reason:'Test'}),/voucher/);
+ }
+ const cancel=actor=>db.action(actor,'payment.cancel',{id:paid.id,version:paid.version,reason:'Cheque voided'});
+ assert.throws(()=>cancel(accounts),/Chief/);
+ db.db.exec("CREATE TEMP TRIGGER reject_void BEFORE UPDATE ON documents WHEN old.bucket='vouchers' BEGIN SELECT RAISE(ABORT,'forced rollback'); END");
+ assert.throws(()=>cancel(chief),/forced rollback/);
+ db.db.exec("DROP TRIGGER reject_void");
+ assert.equal(db.bankBalance(testBank.id,today()),990000);
+ assert.equal(current().status,'paid');
+ const liability=db.balance('0303630',today(),'General Fund');
+ cancel(chief);
+ assert.equal(current().status,'approved');
+ assert.equal(current().payment,undefined);
+ assert.equal(db.bankBalance(testBank.id,today()),1000000);
+ assert.equal(db.balance('0303630',today(),'General Fund'),liability-10000);
+ assert.throws(()=>cancel(chief),/Refresh/);
+ const pay=chequeNumber=>db.action(cashier,'payment.pay',{id:paid.id,version:current().version,mode:'Bank',bankAccountId:testBank.id,chequeNumber,date:today(),cashbook:'Bank book',receiver:'Test receipt'});
+ assert.throws(()=>pay('1001'),/already/);
+ assert.throws(()=>pay('01001'),/already/);
+ pay('1002');
+ assert.notEqual(current().payment.voucherNumber,paid.payment.voucherNumber);
+ assert.equal(review(db,chief).payments.length,1);
+ assert.equal(db.bankBalance(testBank.id,today()),990000);
+ assert.equal(db.verifyAudit(),true);
+});
 db.close();const reopened=new CouncilDB(directory);test('SQLite records survive application restart',()=>{assert.equal(reopened.paymentState().vouchers[0].status,'paid');assert.equal(reopened.verifyAudit(),true)});reopened.close();console.log(`${count} offline accounting checks passed. Test-only data: ${directory}`);
 
 
