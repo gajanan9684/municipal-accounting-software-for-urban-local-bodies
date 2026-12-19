@@ -43,5 +43,5 @@ const server=http.createServer(async(req,res)=>{
   const requested=decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname),base=path.join(root,'public'),file=path.resolve(base,'.'+requested);if(!file.startsWith(base+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-cache'});fs.createReadStream(file).pipe(res);
  }catch(e){json(res,400,{error:e.message});}
 });
-server.listen(port,'127.0.0.1',()=>console.log(`Municipalaccounting offline: ${origin}`));
+server.listen(port,'127.0.0.1',()=>console.log(`Municipal_Accounting offline: ${origin}`));
 for(const sig of ['SIGINT','SIGTERM'])process.on(sig,()=>server.close(()=>{store.close();process.exit(0);}));
