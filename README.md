@@ -21,3 +21,6 @@ The v0.7.1 Windows build prevents ordinary manual journals from making cash in h
 The reference catalogue and generated blank English and Marathi Form 64 are included. Features that open or append to original statutory PDFs require separately supplied copies at the catalogue paths. Validate outputs and workflows against the applicable accounting rules before official use.
 
 The project code is released under the MIT License. See `LICENSE`, `docs/THIRD-PARTY-NOTICES.txt`, and `public/fonts/OFL.txt`.
+
+
+Build workflow retry recorded after Windows packaging path correction.
