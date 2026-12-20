@@ -1,9 +1,9 @@
-# Municipal Accounting web demonstration
+# Municipal Accounting v0.7.0 web preview
 
-Public demo — https://municipal-accounting-demo-gajanan.leantick32.chatgpt.site
+Public preview — https://municipal-accounting-demo-gajanan.leantick32.chatgpt.site
 
-The source of the static demonstration is in this directory. It includes a browser-only synthetic General Fund ledger. Visitors can add balanced sample journals, see budget and bank movements, export sample CSV, and reset their own browser data.
+This preview uses the browser interface and bundled assets from the desktop v0.7.0 release in `public/`. The website serves `public/` as its root, injects `web-demo/demo-api.js` before `public/assets/bootstrap.js`, and adds `web-demo/demo-state.json` at `/demo-state.json`. `web-demo/index.html` shows the corresponding entry point.
 
-**Scope:** This is a demonstration of selected workflows, not the full desktop program. It does not connect to the desktop SQLite database, support officer roles, provide shared records, or accept real council accounts. Browser storage is local to each visitor and can be cleared. For an operational multi-officer deployment, implement a private hosted database, server-side authorization, backups, and an approved hosting and data policy. The v0.7.0 desktop source remains under app/ and public/.
+The sample data was generated from the repository's synthetic accounting tests. The demo shows the original dashboard and 20-module navigation. Sample journal posting runs in the visitor's browser session. Other actions require the desktop server and return a clear error. Browser state can be reset with the banner button. This public preview does not host real municipal records or provide shared officer sign-in.
 
-To preview locally, serve web-demo/ as static files (for example with a simple local static server). No build is required. The deployed demonstration is hosted separately as a public Site and its source is mirrored here.
+For a complete operational web application, the Node/SQLite server in `app/` needs a private hosted deployment, authenticated officer access, council isolation, backup and recovery, and review of permission and financial controls before entering actual records.
