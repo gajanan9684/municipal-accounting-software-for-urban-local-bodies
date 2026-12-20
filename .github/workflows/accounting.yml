@@ -28,3 +28,53 @@ jobs:
           path: public/assets/app.js
           if-no-files-found: error
           retention-days: 7
+
+  publish-windows:
+    name: Publish Windows v0.7.1
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[publish v0.7.1]')
+    needs: test
+    runs-on: windows-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - name: Rebuild the verified Windows package
+        shell: pwsh
+        run: |
+          $assetUrl = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/v0.7.0/Municipalaccounting-v0.7.0-windows-x64.zip"
+          Invoke-WebRequest -Uri $assetUrl -OutFile "$env:RUNNER_TEMP\base.zip"
+          Expand-Archive -Path "$env:RUNNER_TEMP\base.zip" -DestinationPath "$env:RUNNER_TEMP\package"
+          $old = Join-Path "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.0"
+          $new = Join-Path "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.1"
+          Rename-Item $old $new
+          Copy-Item "app\database.cjs" "$new\app\database.cjs" -Force
+          Copy-Item "public\assets\app.js" "$new\public\assets\app.js" -Force
+          New-Item -ItemType Directory -Path "$new\tests" -Force | Out-Null
+          Copy-Item "tests\cash.test.cjs" "$new\tests\cash.test.cjs" -Force
+          Compress-Archive -Path $new -DestinationPath "$env:GITHUB_WORKSPACE\Municipalaccounting-v0.7.1-windows-x64.zip" -CompressionLevel Optimal
+          $hash = (Get-FileHash "$env:GITHUB_WORKSPACE\Municipalaccounting-v0.7.1-windows-x64.zip" -Algorithm SHA256).Hash.ToLower()
+          "SHA256=$hash" | Out-File "$env:GITHUB_WORKSPACE\release-notes.txt" -Encoding utf8
+      - name: Publish GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $hash = (Get-Content "$env:GITHUB_WORKSPACE\release-notes.txt" -Raw).Trim()
+          $notes = @"
+          Municipal Accounting v0.7.1 for Windows
+
+          This build includes the cash journal safeguard merged in commit $env:GITHUB_SHA. Ordinary manual journals cannot make cash in hand negative on the posting date or a later recorded date.
+
+          Windows and Linux accounting checks passed, including the cash overdraw regression test. This remains a pilot release: reconcile a pilot month against independent records and obtain council sign-off before official use.
+
+          $hash
+          "@
+          $notes | Out-File "$env:GITHUB_WORKSPACE\release-notes.txt" -Encoding utf8
+          gh release create v0.7.1 "$env:GITHUB_WORKSPACE\Municipalaccounting-v0.7.1-windows-x64.zip" --repo "$env:GITHUB_REPOSITORY" --title "Municipalaccounting v0.7.1 for Windows" --notes-file "$env:GITHUB_WORKSPACE\release-notes.txt"
