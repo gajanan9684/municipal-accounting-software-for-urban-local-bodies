@@ -51,8 +51,8 @@ jobs:
           $assetUrl = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/v0.7.0/Municipalaccounting-v0.7.0-windows-x64.zip"
           Invoke-WebRequest -Uri $assetUrl -OutFile "$env:RUNNER_TEMP\base.zip"
           Expand-Archive -Path "$env:RUNNER_TEMP\base.zip" -DestinationPath "$env:RUNNER_TEMP\package"
-          $old = Join-Path "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.0"
-          $new = Join-Path "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.1"
+          $old = "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.0"
+          $new = "$env:RUNNER_TEMP\package\Municipalaccounting-v0.7.1"
           Rename-Item $old $new
           Copy-Item "app\database.cjs" "$new\app\database.cjs" -Force
           Copy-Item "public\assets\app.js" "$new\public\assets\app.js" -Force
