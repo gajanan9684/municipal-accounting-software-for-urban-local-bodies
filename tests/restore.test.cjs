@@ -17,7 +17,17 @@ test('Local server restores ledger, attachment and audit chain and ends the old 
   fs.mkdirSync(folder,{recursive:true});
   fs.writeFileSync(file,'%PDF-test attachment');
   db.close();
-  const port=45000+Math.floor(Math.random()*10000),origin='http://127.0.0.1:'+port;
+  // Ask the OS for an available loopback port. Random numeric ports can land
+  // in Windows' excluded/reserved ranges even when no process owns them.
+  const port=await new Promise((resolve,reject)=>{
+    const listener=require('node:net').createServer();
+    listener.once('error',reject);
+    listener.listen(0,'127.0.0.1',()=>{
+      const available=listener.address().port;
+      listener.close(error=>error?reject(error):resolve(available));
+    });
+  });
+  const origin='http://127.0.0.1:'+port;
   const server=spawn(process.execPath,[require.resolve('../app/server.cjs')],{
     env:{...process.env,NAGAR_PORT:String(port),NAGAR_DATA_DIR:dir},stdio:['ignore','pipe','inherit']});
   t.after(async()=>{
@@ -26,7 +36,10 @@ test('Local server restores ledger, attachment and audit chain and ends the old 
     }
     fs.rmSync(dir,{recursive:true,force:true,maxRetries:3});
   });
-  await once(server.stdout,'data');
+  await Promise.race([
+    once(server.stdout,'data'),
+    once(server,'exit').then(([code,signal])=>{throw Error(`Local restore server exited before listening (code ${code}, signal ${signal})`);})
+  ]);
   let cookie='';
   async function request(endpoint,payload){
     const res=await fetch(origin+'/api/'+endpoint,{headers:{origin,cookie,'content-type':'application/json'},

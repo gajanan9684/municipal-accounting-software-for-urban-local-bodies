@@ -25,5 +25,5 @@
   window.addEventListener('unhandledrejection', function (e) { fail(e.reason, 'promise'); });
   window.addEventListener('nagar-startup-error', function (e) { fail(e.detail || Error('The interface could not render.'), 'render'); });
   window.nagarStartupReport = report;
-  import('/assets/app.js?build=0.6.1').catch(function (e) { fail(e, 'module-load'); });
+  import('/assets/app.js?build=0.7.2').catch(function (e) { fail(e, 'module-load'); });
 }());

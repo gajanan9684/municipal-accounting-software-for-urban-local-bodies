@@ -1,11 +1,11 @@
-# Municipal_Accounting 0.7.0
+# Municipal_Accounting 0.7.2 pilot
 
-Pilot based on the v0.6.2 GitHub tree at d036ca03fabeb4f95a18a7f804a5294f3eaf968e. This package contains source, browser assets and tests. It does not bundle Node.js or a compiled Windows executable.
+The source repository contains source code, browser assets and tests. The downloadable Windows x64 pilot ZIP also bundles a Node.js 24 runtime and a compiled launcher. Do not confuse a GitHub source archive with the Windows ZIP.
 
 ## Run a separate Windows pilot
 
 1. Extract the entire ZIP to a new writable folder. Keep your original installation and its data folder separate.
-2. Use Node.js 24 or later. Alternatively, copy only the runtime folder from your existing v0.6.2 Windows application beside Start-Pilot.cmd. Check that runtime/node.exe is present.
+2. The Windows pilot ZIP includes runtime/node.exe. If using source instead, install Node.js 24 or later.
 3. Double-click Start-Pilot.cmd. Wait for the offline service message, then open http://127.0.0.1:41870/ in Edge. Keep the window open. Use Ctrl+C to stop.
 4. Create a test council and Chief Officer account. Start with synthetic entries. The launcher writes to pilot-data. An ordinary npm start instead uses data and port 41863.
 5. Open Financial review from the sidebar as Chief Officer, Accounts Officer or Internal Auditor. Select the year. Use Print review for a landscape report.
@@ -37,3 +37,7 @@ GitHub Actions run 50516489915 passed on Windows and Linux with Node 24, includi
 An isolated Windows pilot using packaged prebuilt assets and an existing Node 24 runtime launched successfully. Synthetic sign-in, local bill and voucher creation, and English and Marathi Form 64 PDF generation were smoke-tested. This was not a complete accounting or deployment validation.
 
 This update supersedes the earlier outstanding-check paragraph. Council reconciliation and sign-off, Windows distribution validation, and runtime verification of the freshly rebuilt bundle remain outstanding. This is a pilot release candidate, not a certified production release.
+
+### v0.7.2 release gate
+
+The Windows package is built from the same source revision as the tested code, not an overlay on a previous ZIP. CI checks the extracted ZIP, bundled runtime, isolated launcher startup and accounting tests. Full interactive Windows/Edge and council reconciliation remain separate pilot checks. The public browser demo uses synthetic data only.

@@ -16,3 +16,13 @@
 .grant-register .tablescroll table{min-width:1800px}.grant-register th,.grant-register td{white-space:nowrap}.grant-register td:nth-child(2),.grant-register td:nth-child(4),.grant-register td:nth-child(7),.grant-register td:nth-child(12){white-space:normal;min-width:150px}.grant-register td:nth-child(6),.grant-register td:nth-child(11){min-width:125px}.grant-register td small{white-space:nowrap}
 .budget-edit{margin-left:18px}
 .tablescroll td{white-space:nowrap;overflow-wrap:normal}.tablescroll td small{white-space:normal;overflow-wrap:anywhere}.tablescroll td>strong{white-space:nowrap}
+.sidebar .brand{font-size:15px;letter-spacing:-.4px;gap:9px;margin:0 4px 25px;min-width:0}
+.sidebar .brand>div{min-width:0;line-height:1.15}
+.sidebar .brand>span{width:36px;height:36px}
+.sidebar .brand small{font-size:6.5px;letter-spacing:1.6px}
+.sidebar a.navhome{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:none;color:#b2c6ab;border-radius:5px;padding:8px 10px;min-height:32px;width:100%;font-size:10px;text-decoration:none}
+.sidebar a.navhome svg{color:#8eac88;flex-shrink:0;stroke-width:1.7}
+.sidebar a.navhome:hover{background:#2b5142}
+@media(max-width:1250px){.sidebar .brand{font-size:14px;gap:8px;margin-left:2px;margin-right:2px}}
+@media(max-width:980px){.sidebar .brand{font-size:13px;gap:7px;margin-left:0;margin-right:0}.sidebar .brand>span{width:32px;height:32px}.sidebar .brand small{font-size:5.5px;letter-spacing:1.2px}}
+@media(max-width:700px){.sidebar .brand{font-size:15px;gap:9px;margin:0 4px 25px}.sidebar .brand>span{width:36px;height:36px}.sidebar .brand small{font-size:6.5px;letter-spacing:1.6px}}
