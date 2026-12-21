@@ -28,3 +28,58 @@ jobs:
           path: public/assets/app.js
           if-no-files-found: error
           retention-days: 7
+
+  package-windows:
+    name: Build and verify Windows pilot
+    needs: test
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          architecture: x64
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - name: Package from current source and smoke-test extracted ZIP
+        shell: pwsh
+        run: ./tools/package-windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-pilot
+          path: |
+            dist/*-windows-x64.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 14
+
+  publish-windows:
+    name: Publish verified Windows pilot
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[publish pilot]')
+    needs: package-windows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-pilot
+          path: dist
+      - name: Verify checksum and publish new version
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(node -p "require('./package.json').version")
+          tag="v$version"
+          asset="Municipalaccounting-$tag-windows-x64.zip"
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Refusing to replace existing release $tag" >&2
+            exit 1
+          fi
+          gh release create "$tag" "dist/$asset" dist/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Municipalaccounting $tag for Windows" --notes "Built from this source revision with Windows/Linux accounting tests, a clean extracted Windows launcher smoke test and a package SHA256. This is a pilot, not a certified production release. Use synthetic records and reconcile against independent records before official use."
