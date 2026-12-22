@@ -1,4 +1,4 @@
-# Municipal_Accounting 0.7.2 pilot
+# Municipal_Accounting 0.7.3 pilot
 
 The source repository contains source code, browser assets and tests. The downloadable Windows x64 pilot ZIP also bundles a Node.js 24 runtime and a compiled launcher. Do not confuse a GitHub source archive with the Windows ZIP.
 
@@ -6,8 +6,8 @@ The source repository contains source code, browser assets and tests. The downlo
 
 1. Extract the entire ZIP to a new writable folder. Keep your original installation and its data folder separate.
 2. The Windows pilot ZIP includes runtime/node.exe. If using source instead, install Node.js 24 or later.
-3. Double-click Start-Pilot.cmd. Wait for the offline service message, then open http://127.0.0.1:41870/ in Edge. Keep the window open. Use Ctrl+C to stop.
-4. Create a test council and Chief Officer account. Start with synthetic entries. The launcher writes to pilot-data. An ordinary npm start instead uses data and port 41863.
+3. Double-click Start-Pilot.cmd. Ensure port 41870 is free. Wait for the offline service message, then open http://127.0.0.1:41870/ in Edge. If startup fails or the address belongs to another installation, do not open it or enter records. Keep the window open. Use Ctrl+C to stop.
+4. Create a test council and Chief Officer account. Start with synthetic entries. Start-Pilot.cmd writes to pilot-data. An ordinary npm start instead uses data and port 41863.
 5. Open Financial review from the sidebar as Chief Officer, Accounts Officer or Internal Auditor. Select the year. Use Print review for a landscape report.
 
 Before testing a backup, retain an independent copy of the original data and attachments. Restore only in a disposable pilot installation. Restoring replaces pilot records. Do not copy pilot databases back over production.
@@ -41,3 +41,7 @@ This update supersedes the earlier outstanding-check paragraph. Council reconcil
 ### v0.7.2 release gate
 
 The Windows package is built from the same source revision as the tested code, not an overlay on a previous ZIP. CI checks the extracted ZIP, bundled runtime, isolated launcher startup and accounting tests. Full interactive Windows/Edge and council reconciliation remain separate pilot checks. The public browser demo uses synthetic data only.
+
+### v0.7.3 installation isolation
+
+The normal Windows EXE checks both the running server version and a fingerprint of its installation and data paths before opening Edge. If another installation, an older build, or an unexpected data directory is using the port, it refuses to open a ledger rather than reusing that service. It does not stop an existing municipal service. Use the documented separate pilot mode only after it reports successful startup, or a clean test PC. CI exercises this collision guard using two disposable extracted installations and a legacy status response.

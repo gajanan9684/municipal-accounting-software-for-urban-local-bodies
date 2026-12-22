@@ -11,7 +11,8 @@ if errorlevel 1 (
 )
 set "NAGAR_PORT=41870"
 set "NAGAR_DATA_DIR=%CD%\pilot-data"
-echo Open http://127.0.0.1:41870/ in Edge after the offline service starts.
+echo Wait for the Municipal_Accounting offline startup message before opening the displayed address.
+echo If the service reports an error or port 41870 is in use, do not open the address.
 echo Pilot records are stored in pilot-data. Keep this window open.
 "%NODE%" app\server.cjs
 pause

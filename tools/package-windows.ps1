@@ -44,8 +44,9 @@ try {
   $assembly = Join-Path $work 'ReleaseVersion.cs'
   "[assembly:System.Reflection.AssemblyVersion(`"$version.0`")]`n[assembly:System.Reflection.AssemblyFileVersion(`"$version.0`")]" | Set-Content -Encoding UTF8 $assembly
   $exe = Join-Path $package 'Municipalaccounting.exe'
-  & $csc /nologo /target:winexe /platform:x64 "/out:$exe" /reference:System.Windows.Forms.dll (Join-Path $package 'tools/Launcher.cs') $assembly
+  & $csc /nologo /target:winexe /platform:x64 "/out:$exe" /reference:System.Windows.Forms.dll /reference:System.Web.Extensions.dll (Join-Path $package 'tools/Launcher.cs') $assembly
   if ($LASTEXITCODE -ne 0 -or -not (Test-Path $exe)) { throw 'Launcher compilation failed' }
+  if ([Reflection.AssemblyName]::GetAssemblyName($exe).Version.ToString(3) -ne $version) { throw 'Compiled launcher assembly version mismatch' }
   $zip = Join-Path $dist "$name-windows-x64.zip"
   Compress-Archive -Path $package -DestinationPath $zip -CompressionLevel Optimal -Force
   $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
@@ -58,6 +59,8 @@ try {
   if ((Get-Content (Join-Path $verified 'package.json') -Raw | ConvertFrom-Json).version -ne $version) { throw 'Package version mismatch' }
   $launched = Start-Process -FilePath (Join-Path $verified 'Municipalaccounting.exe') -ArgumentList @('--smoke-test',$version) -PassThru -Wait
   if ($launched.ExitCode -ne 0) { throw "Extracted Windows launcher smoke failed: $($launched.ExitCode)" }
+  & (Join-Path $verified 'runtime/node.exe') (Join-Path $verified 'tools/test-windows-launcher.cjs') $verified
+  if ($LASTEXITCODE -ne 0) { throw 'Windows launcher isolation test failed' }
   Push-Location $verified
   try {
     $files = @(Get-ChildItem tests -Filter '*.test.cjs' | ForEach-Object { $_.FullName })
