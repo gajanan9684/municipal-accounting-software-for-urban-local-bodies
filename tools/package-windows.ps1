@@ -46,6 +46,7 @@ try {
   $exe = Join-Path $package 'Municipalaccounting.exe'
   & $csc /nologo /target:winexe /platform:x64 "/out:$exe" /reference:System.Windows.Forms.dll /reference:System.Web.Extensions.dll (Join-Path $package 'tools/Launcher.cs') $assembly
   if ($LASTEXITCODE -ne 0 -or -not (Test-Path $exe)) { throw 'Launcher compilation failed' }
+  if ([Reflection.AssemblyName]::GetAssemblyName($exe).Version.ToString(3) -ne $version) { throw 'Compiled launcher assembly version mismatch' }
   $zip = Join-Path $dist "$name-windows-x64.zip"
   Compress-Archive -Path $package -DestinationPath $zip -CompressionLevel Optimal -Force
   $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()

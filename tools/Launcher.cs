@@ -43,6 +43,7 @@ class Launcher {
    Process.Start(app);return 0;
   }catch(Exception e){
    if(!check)MessageBox.Show(e.Message,"Municipal_Accounting",MessageBoxButtons.OK,MessageBoxIcon.Error);
+   else Console.Error.WriteLine(e.ToString());
    return 1;
   }
  }
@@ -87,7 +88,9 @@ class Launcher {
  }
  static void StartOrReuse(string root,string node,string server,string data,int port,string version,bool requireExisting){
   string identity=Identity(root,data);
-  var state=Probe(port,version,identity);
+  var initial=Status(port);
+  var state=initial==null?ServiceState.Unavailable:Matches(initial,version,identity)?ServiceState.Matching:ServiceState.Different;
+  if(requireExisting)Console.Error.WriteLine("Launcher expected version="+version+", identity="+identity+"; service="+(initial==null?"unavailable":new JavaScriptSerializer().Serialize(new[]{initial.ContainsKey("version")?initial["version"]:null,initial.ContainsKey("installationId")?initial["installationId"]:null}))); 
   if(state==ServiceState.Matching)return;
   if(state==ServiceState.Different)throw Collision(port);
   if(requireExisting)throw new Exception("No existing service is available to verify.");

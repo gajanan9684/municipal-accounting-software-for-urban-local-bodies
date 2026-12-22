@@ -38,8 +38,9 @@ async function stop(child){
  const done=once(child,'exit');child.kill();await done;
 }
 async function launch(root,port){
- const child=spawn(path.join(root,'Municipalaccounting.exe'),['--check-launch',String(port)],{cwd:root,stdio:'ignore',windowsHide:true});
- const [code]=await once(child,'exit');return code;
+ const child=spawn(path.join(root,'Municipalaccounting.exe'),['--check-launch',String(port)],{cwd:root,stdio:['ignore','pipe','pipe'],windowsHide:true});
+ let details='';child.stdout.on('data',b=>details+=b);child.stderr.on('data',b=>details+=b);
+ const [code]=await once(child,'close');console.log('Launcher check ('+path.basename(root)+'): '+code+' '+details.trim());return code;
 }
 async function main(){
  assert.equal(process.platform,'win32','This test requires the compiled Windows EXE');
