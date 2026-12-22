@@ -5,6 +5,8 @@ using System.IO;
 using System.Net;
 using System.Net.Sockets;
 using System.Reflection;
+using System.Runtime.InteropServices;
+using Microsoft.Win32.SafeHandles;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
@@ -48,7 +50,35 @@ class Launcher {
   }
  }
 
- static string IdentityPath(string p){return Path.GetFullPath(p).TrimEnd('\\','/').ToLowerInvariant();}
+ // Resolve Windows aliases (including short DOS names and junctions) exactly as
+ // Node's fs.realpathSync.native does. For a not-yet-created data directory,
+ // resolve the nearest existing parent and append the missing directory names.
+ [DllImport("kernel32.dll",CharSet=CharSet.Unicode,SetLastError=true)]
+ static extern SafeFileHandle CreateFile(string fileName,uint access,uint share,IntPtr security,uint creation,uint flags,IntPtr template);
+ [DllImport("kernel32.dll",CharSet=CharSet.Unicode,SetLastError=true)]
+ static extern uint GetFinalPathNameByHandle(SafeFileHandle handle,StringBuilder path,uint capacity,uint flags);
+ static string CanonicalPath(string p){
+  string full=Path.GetFullPath(p);
+  if(full.Length>Path.GetPathRoot(full).Length)full=full.TrimEnd('\\','/');
+  if(!Directory.Exists(full)){
+   string trimmed=full.TrimEnd('\\','/');
+   string parent=Path.GetDirectoryName(trimmed);
+   if(String.IsNullOrEmpty(parent)||parent==full)throw new IOException("Cannot resolve the installation or data folder.");
+   return Path.Combine(CanonicalPath(parent),Path.GetFileName(trimmed));
+  }
+  using(var handle=CreateFile(full,0,7,IntPtr.Zero,3,0x02000000,IntPtr.Zero)){
+   if(handle.IsInvalid)throw new IOException("Cannot resolve the installation or data folder (Windows error "+Marshal.GetLastWin32Error()+").");
+   var buffer=new StringBuilder(1024);
+   uint count=GetFinalPathNameByHandle(handle,buffer,(uint)buffer.Capacity,0);
+   if(count>=buffer.Capacity){buffer=new StringBuilder((int)count+1);count=GetFinalPathNameByHandle(handle,buffer,(uint)buffer.Capacity,0);}
+   if(count==0||count>=buffer.Capacity)throw new IOException("Cannot resolve the Windows folder path.");
+   string actual=buffer.ToString();
+   if(actual.StartsWith(@"\\?\UNC\",StringComparison.OrdinalIgnoreCase))return @"\\"+actual.Substring(8);
+   if(actual.StartsWith(@"\\?\",StringComparison.Ordinal))return actual.Substring(4);
+   return actual;
+  }
+ }
+ static string IdentityPath(string p){return CanonicalPath(p).TrimEnd('\\','/').ToLowerInvariant();}
  static string Identity(string root,string data){
   byte[] bytes=Encoding.UTF8.GetBytes(IdentityPath(root)+"\n"+IdentityPath(data));
   using(var hash=SHA256.Create())return BitConverter.ToString(hash.ComputeHash(bytes)).Replace("-","").ToLowerInvariant();

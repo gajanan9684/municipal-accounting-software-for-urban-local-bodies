@@ -65,6 +65,10 @@ async function main(){
   let second=await start(b,dataB,port);child=second.child;
   assert.notEqual(first.result.installationId,second.result.installationId,'Copied folders must have distinct identities');
   assert.equal(await launch(b,port),0);
+  const alias=path.join(work,'Alias of Second Copy');
+  fs.symlinkSync(b,alias,'junction');
+  assert.equal(await launch(alias,port),0,'A directory junction to the same physical installation must reuse it');
+  fs.unlinkSync(alias);
   assert.equal(await launch(a,port),1);
   await stop(child);child=null;
 

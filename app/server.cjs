@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..'),dir=path.resolve(process.env.NAGAR_DATA_
 const attempts=new Map();const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 // This identifies the actual installation and database directory, not just the product.
 // Paths are never sent to the browser. A copied folder gets a different identity.
-function identityPath(p){const resolved=path.resolve(p).replace(/[\\/]+$/,'');return process.platform==='win32'?resolved.toLowerCase():resolved;}
+function identityPath(p){const resolved=fs.realpathSync.native(p).replace(/[\\/]+$/,'');return process.platform==='win32'?resolved.toLowerCase():resolved;}
 const installationId=digest(Buffer.from(identityPath(root)+'\n'+identityPath(dir),'utf8'));
 function json(res,status,value,extra={}){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...extra});res.end(JSON.stringify(value));}
 async function body(req,max=24*1024*1024){let total=0,parts=[];for await(const chunk of req){total+=chunk.length;if(total>max)throw Error('Request exceeds the allowed size.');parts.push(chunk);}return JSON.parse(Buffer.concat(parts).toString('utf8')||'{}');}
