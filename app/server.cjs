@@ -2,6 +2,10 @@ const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),
 const {CouncilDB,passwordOK}=require('./database.cjs');const {modules,roles}=require('./modules.cjs');
 const root=path.resolve(__dirname,'..'),dir=path.resolve(process.env.NAGAR_DATA_DIR||path.join(root,'data')),port=Number(process.env.NAGAR_PORT||41863),origin=`http://127.0.0.1:${port}`;let store=new CouncilDB(dir);
 const attempts=new Map();const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
+// This identifies the actual installation and database directory, not just the product.
+// Paths are never sent to the browser. A copied folder gets a different identity.
+function identityPath(p){const resolved=path.resolve(p).replace(/[\\/]+$/,'');return process.platform==='win32'?resolved.toLowerCase():resolved;}
+const installationId=digest(Buffer.from(identityPath(root)+'\n'+identityPath(dir),'utf8'));
 function json(res,status,value,extra={}){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...extra});res.end(JSON.stringify(value));}
 async function body(req,max=24*1024*1024){let total=0,parts=[];for await(const chunk of req){total+=chunk.length;if(total>max)throw Error('Request exceeds the allowed size.');parts.push(chunk);}return JSON.parse(Buffer.concat(parts).toString('utf8')||'{}');}
 function token(req){return /(?:^|;\s*)nagar_session=([a-f0-9]{64})(?:;|$)/.exec(req.headers.cookie||'')?.[1];}
@@ -14,7 +18,7 @@ const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,origin);res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' blob:; object-src 'self' blob:; base-uri 'none'; form-action 'self'; frame-ancestors 'self'");
   if(req.method==='POST'&&req.headers.origin!==origin)return json(res,403,{error:'Only the local desktop app may submit requests.'});
   const actor=store.authenticate(token(req));
-  if(url.pathname==='/api/status')return json(res,200,{application:'NagarLedgerOffline',version:require('../package.json').version,setupRequired:store.db.prepare('SELECT count(*) n FROM users').get().n===0,actor,modules,roles});
+  if(url.pathname==='/api/status')return json(res,200,{application:'NagarLedgerOffline',version:require('../package.json').version,installationId,setupRequired:store.db.prepare('SELECT count(*) n FROM users').get().n===0,actor,modules,roles});
   if(url.pathname==='/api/startup-error'&&req.method==='POST'){const p=await body(req,10000),file=path.join(dir,'startup-errors.log');if(fs.existsSync(file)&&fs.statSync(file).size>1000000)fs.renameSync(file,file+'.previous');fs.appendFileSync(file,JSON.stringify({at:new Date().toISOString(),phase:String(p.phase||'startup').slice(0,50),message:String(p.message||'').slice(0,1500),stack:String(p.stack||'').slice(0,5000)})+'\n');return json(res,200,{ok:true});}
   if(url.pathname==='/api/setup'&&req.method==='POST'){store.setup(await body(req));return json(res,200,{ok:true});}
   if(url.pathname==='/api/login'&&req.method==='POST'){const p=await body(req,10000),key=String(p.username||'').toLowerCase(),a=attempts.get(key)||{n:0,since:Date.now()};if(Date.now()-a.since>15*60000){a.n=0;a.since=Date.now();}if(a.n>=5)throw Error('Too many attempts. Wait 15 minutes before trying again.');try{const t=store.login(String(p.username||''),String(p.password||''));attempts.delete(key);return json(res,200,{ok:true},{'Set-Cookie':`nagar_session=${t}; HttpOnly; SameSite=Strict; Path=/; Max-Age=43200`});}catch(e){a.n++;attempts.set(key,a);throw e;}}
